@@ -1,0 +1,12 @@
+[package]
+name = "plugin-discord-connector"
+version = "0.1.0"
+edition = "2021"
+description = "Discord connector lama (maddinat0r) di ABI plugin Fase 8: subset API di atas plugin-discord"
+license = "MIT"
+[lib]
+name = "plugin_discord_connector"
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+samp-plugin-sdk = { path = "../samp-plugin-sdk" }
+plugin-discord = { path = "../plugin-discord" }

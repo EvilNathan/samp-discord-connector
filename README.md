@@ -1,3 +1,18 @@
+# Discord connector — Rust port (Fase 8)
+
+> **Rust rewrite** for [samp-server-rust](https://github.com/NathanKanaeru/samp-rust),
+> clean-room from the original `.inc` + public documentation (the original
+> C++ source was not read). Pawn API backward compatible.
+> Source: [`rust/crates/plugin-discord-connector`](rust/crates/plugin-discord-connector). 122 natives, 17 forwards (legacy API, exact subset of the samp-discord-api Rust crate it wraps), mock-tested.
+> QA status and known limits: `rust/crates/plugin-discord-connector/QA-LEDGER.md`.
+> Build: `cd rust && cargo build --release -p plugin-discord-connector`, or static-link
+> via the server `plugin-discord-connector` feature.
+>
+> Credits: original by maddinat0r. Licence: MIT (see LICENSE, unchanged).
+> Original documentation follows below.
+
+---
+
 # Discord connector plugin for San Andreas Multiplayer (SA:MP)
 
 | AppVeyor CI | Total downloads | Latest release |
